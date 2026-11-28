@@ -68,3 +68,11 @@ FocusFlow-Study-Timer/
 - Daily and weekly study statistics.
 - Long break after every four focus sessions.
 - Packaging as an installable .exe file.
+
+## Author
+Zohana Ali
+
+Computer Science and Engineering (CSE) Student
+Bangladesh Army University of Science and Technology (BAUST), Saidpur, Bangladesh
+
+GitHub: zohana-06
