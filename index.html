@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="Content-Security-Policy"
+        content="default-src 'self'; style-src 'self'; script-src 'self'">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow – Study Timer</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-mode="focus">
+
+  <main class="app">
+
+    <header class="app-header">
+      <h1 class="app-title">FocusFlow</h1>
+      <p class="app-subtitle">Study Timer</p>
+    </header>
+
+    <!-- Mode selector -->
+    <div class="mode-selector">
+      <button id="focusModeButton" class="mode-button active">Focus</button>
+      <button id="breakModeButton" class="mode-button">Break</button>
+    </div>
+
+    <!-- Timer card -->
+    <section class="card timer-card">
+      <p id="modeLabel" class="mode-label">Focus Session</p>
+      <p id="timeDisplay" class="time-display">25:00</p>
+
+      <div class="progress-track">
+        <div id="progressBar" class="progress-bar"></div>
+      </div>
+
+      <p id="messageText" class="message-text"></p>
+
+      <div class="controls">
+        <button id="startButton" class="control-button primary">Start</button>
+        <button id="pauseButton" class="control-button">Pause</button>
+        <button id="resetButton" class="control-button">Reset</button>
+      </div>
+    </section>
+
+    <!-- Session counter card -->
+    <section class="card session-card">
+      <p class="session-label">Completed Focus Sessions</p>
+      <p id="sessionCount" class="session-count">0</p>
+    </section>
+
+  </main>
+
+  <script src="renderer.js"></script>
+</body>
+</html>

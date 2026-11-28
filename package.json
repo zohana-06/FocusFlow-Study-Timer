@@ -1,0 +1,14 @@
+{
+  "name": "focusflow-study-timer",
+  "version": "1.0.0",
+  "description": "A Pomodoro-style study timer desktop application built with Electron.js",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron ."
+  },
+  "author": "zohana-06",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^45.3.2"
+  }
+}

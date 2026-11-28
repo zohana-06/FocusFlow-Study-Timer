@@ -1,0 +1,186 @@
+/* ---------- Colors and basic settings ---------- */
+:root {
+  --background: #0f172a;
+  --card-background: #1e293b;
+  --border-color: #334155;
+  --text-main: #f1f5f9;
+  --text-muted: #94a3b8;
+  --accent: #818cf8;          /* focus mode color (soft indigo) */
+}
+
+/* When the page is in break mode, use a green accent instead */
+body[data-mode="break"] {
+  --accent: #34d399;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--text-main);
+  font-family: "Segoe UI", system-ui, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+/* ---------- Layout ---------- */
+.app {
+  width: 100%;
+  max-width: 480px;
+  padding: 24px;
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.app-header {
+  text-align: center;
+}
+
+.app-title {
+  font-size: 28px;
+  font-weight: 700;
+  letter-spacing: 1px;
+}
+
+.app-subtitle {
+  color: var(--text-muted);
+  font-size: 14px;
+  margin-top: 4px;
+}
+
+/* ---------- Mode selector ---------- */
+.mode-selector {
+  display: flex;
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 14px;
+  padding: 5px;
+  gap: 5px;
+}
+
+.mode-button {
+  flex: 1;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: transparent;
+  color: var(--text-muted);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.mode-button.active {
+  background-color: var(--accent);
+  color: #0f172a;
+}
+
+/* ---------- Cards ---------- */
+.card {
+  background-color: var(--card-background);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  padding: 28px;
+  text-align: center;
+}
+
+.mode-label {
+  color: var(--accent);
+  font-size: 14px;
+  font-weight: 600;
+  text-transform: uppercase;
+  letter-spacing: 2px;
+}
+
+.time-display {
+  font-size: 84px;
+  font-weight: 700;
+  margin: 12px 0 18px;
+  font-variant-numeric: tabular-nums;   /* keeps digits the same width */
+}
+
+/* ---------- Progress bar ---------- */
+.progress-track {
+  height: 6px;
+  background-color: var(--border-color);
+  border-radius: 999px;
+  overflow: hidden;
+}
+
+.progress-bar {
+  height: 100%;
+  width: 0%;
+  background-color: var(--accent);
+  border-radius: 999px;
+  transition: width 0.3s linear;
+}
+
+.message-text {
+  min-height: 24px;
+  margin: 16px 0;
+  color: var(--text-muted);
+  font-size: 15px;
+}
+
+/* ---------- Control buttons ---------- */
+.controls {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.control-button {
+  padding: 12px 26px;
+  border: 1px solid var(--border-color);
+  border-radius: 12px;
+  background-color: transparent;
+  color: var(--text-main);
+  font-size: 15px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s, opacity 0.2s;
+}
+
+.control-button:hover:not(:disabled) {
+  background-color: var(--border-color);
+}
+
+.control-button.primary {
+  background-color: var(--accent);
+  border-color: var(--accent);
+  color: #0f172a;
+}
+
+.control-button.primary:hover:not(:disabled) {
+  background-color: var(--accent);
+  opacity: 0.85;
+}
+
+.control-button:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+/* ---------- Session counter ---------- */
+.session-card {
+  padding: 20px;
+}
+
+.session-label {
+  color: var(--text-muted);
+  font-size: 14px;
+}
+
+.session-count {
+  font-size: 40px;
+  font-weight: 700;
+  margin-top: 6px;
+}
