@@ -75,4 +75,4 @@ Zohana Ali
 Computer Science and Engineering (CSE) Student
 Bangladesh Army University of Science and Technology (BAUST), Saidpur, Bangladesh
 
-GitHub: zohana-06
+GitHub: https://github.com/dashboard
